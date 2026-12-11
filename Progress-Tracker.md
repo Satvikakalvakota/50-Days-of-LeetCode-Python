@@ -3,7 +3,7 @@
 
 | Day | Problem | Topic | Difficulty | Status |
 |---|---|---|---|---|
-| 01 | - | - | - | Pending |
+| 01 | Two Sum | Arrays||Completed|
 | 02 | - | - | - | Pending |
 | 03 | - | - | - | Pending |
 | 04 | - | - | - | Pending |
